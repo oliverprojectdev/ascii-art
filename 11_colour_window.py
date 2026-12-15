@@ -4,7 +4,7 @@ from PIL import Image
 ramp = "@%#*+=-:. "
 
 img = Image.open("examples/colour.jpg").convert("RGB")
-width = 80
+width = 60
 aspect = img.height / img.width
 height = int(width * aspect * 0.5)
 img = img.resize((width, height))
@@ -13,7 +13,8 @@ pygame.init()
 front = pygame.font.SysFont("Courier New", 14)
 char_w, char_h = front.size("@")
 
-screen = pygame.display.set_mode((width * char_w, height * char_h))
+pad = 60
+screen = pygame.display.set_mode((width * char_w + pad * 2, height * char_h + pad * 2))
 pygame.display.set_caption("Colour ASCII Art")
 screen.fill((0, 0, 0))
 
@@ -23,7 +24,7 @@ for y in range(height):
         brightness = (r + g + b) // 3
         index = brightness * (len(ramp) - 1) // 255
         glyph = front.render(ramp[index], True, (r, g, b))
-        screen.blit(glyph, (x * char_w, y * char_h))
+        screen.blit(glyph, (pad + x * char_w, pad + y * char_h))
 
 pygame.display.flip()
 
