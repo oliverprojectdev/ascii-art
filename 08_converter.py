@@ -17,4 +17,3 @@ for y in range(height):
         index = brightness * (len(ramp) - 1) // 255
         line = line + ramp[index]
     print(line)
-

@@ -22,6 +22,10 @@ Each pixel's brightness (0–255) maps to a character from a ramp ordered dark �
 
 Install Pillow with `pip install pillow`, drop an image named `input.jpg` in the folder, and run `python 08_converter.py`.
 
+## Viewing it in a window
+
+Run `09_window.py` to open the ASCII art in its own window instead of the terminal.
+
 ## The learning journey
 
 Each file is one step, building the skills the converter needed:
@@ -34,3 +38,4 @@ Each file is one step, building the skills the converter needed:
 - `06_lists.py` — lists, indexing, and the brightness ramp
 - `07_image_test.py` — reading real pixels with Pillow
 - `08_converter.py` — the full image-to-ASCII converter
+- `09_window.py` — displays the ASCII art in its own window (tkinter)
