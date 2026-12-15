@@ -16,7 +16,7 @@ the main project: it reads an image, measures how light or dark each part is, an
 
 ## how it works!
 
-each pixel's brightness (0–255) maps to a character from a ramp ordered dark → light. Dark areas become heavy characters like `@`, light areas become blank space.
+each pixel's brightness (0–255) maps to a character from a ramp ordered dark → light. dark areas become heavy characters like `@`, light areas become blank space.
 
 ## running it!
 
