@@ -12,7 +12,7 @@ The main project: it reads an image, measures how light or dark each part is, an
 
 **Output:**
 
-![ASCII output](examples/example_output.png)
+![ASCII output](examples/image_output.png)
 
 ## How it works
 
