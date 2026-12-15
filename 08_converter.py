@@ -2,7 +2,7 @@ from PIL import Image
 
 ramp = "@%#*+=-:. "
 
-img = Image.open("input.jpg")
+img = Image.open("examples/input.jpg")
 img = img.convert("L")
 
 width = 80

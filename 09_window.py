@@ -3,7 +3,7 @@ from PIL import Image
 
 ramp = "@%#*+=-:. "
 
-img = Image.open("input.jpg").convert("L")
+img = Image.open("examples/input.jpg").convert("L")
 width = 80
 aspect = img.height / img.width
 height = int(width * aspect * 0.5)

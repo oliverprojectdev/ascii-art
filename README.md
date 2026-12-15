@@ -8,11 +8,11 @@ The main project: it reads an image, measures how light or dark each part is, an
 
 **Input:**
 
-![Source image](input.jpg)
+![Source image](examples/input.jpg)
 
 **Output:**
 
-![ASCII output](example_output.png)
+![ASCII output](examples/example_output.png)
 
 ## How it works
 
