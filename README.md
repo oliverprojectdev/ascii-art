@@ -1,34 +1,34 @@
 # ASCII Art
 
-Teaching myself Python from scratch by building ASCII art — starting with a single printed flower and ending with a program that turns any image into text art.
+teaching myself Python from scratch by building ASCII art, starting with a single printed flower and ending with a program that turns any image into text art.
 
-## Image-to-ASCII converter
+## image-to-ASCII converter
 
-The main project: it reads an image, measures how light or dark each part is, and swaps each patch for a character of matching density.
+the main project: it reads an image, measures how light or dark each part is, and swaps each patch for a character of matching density.
 
-**Input:**
+**input:**
 
 ![Source image](examples/input.jpg)
 
-**Output:**
+**output:**
 
 ![ASCII output](examples/image_output.png)
 
-## How it works
+## how it works
 
-Each pixel's brightness (0–255) maps to a character from a ramp ordered dark → light. Dark areas become heavy characters like `@`, light areas become blank space.
+each pixel's brightness (0–255) maps to a character from a ramp ordered dark → light. Dark areas become heavy characters like `@`, light areas become blank space.
 
-## Running it
+## running it
 
-Install Pillow with `pip install pillow`, drop an image named `input.jpg` in the folder, and run `python 08_converter.py`.
+install Pillow with `pip install pillow`, drop an image named `input.jpg` in the folder, and run `python 08_converter.py`.
 
-## Viewing it in a window
+## viewing it in a window
 
-Run `09_window.py` to open the ASCII art in its own window instead of the terminal.
+run `09_window.py` to open the ASCII art in its own window instead of the terminal.
 
-## The learning journey
+## the learning journey
 
-Each file is one step, building the skills the converter needed:
+each file is one step, building the skills the converter needed:
 
 - `01_hello_flower.py`  first printed ASCII art
 - `02_variables.py`  storing art in variables
