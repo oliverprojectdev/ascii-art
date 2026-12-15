@@ -1,4 +1,3 @@
-import tkinter as tk
 from PIL import Image
 
 ramp = "@%#*+=-:. "
@@ -20,12 +19,3 @@ for y in range(height):
         colour = "\033[38;2;" + str(r) + ";" + str(g) + ";" + str(b) + "m"
         line = line + colour + ramp[index]
     print(line + reset)
-
-window = tk.Tk()
-window.title("ASCII Art")
-window.configure(bg="black")
-
-label = tk.Label(window, text=art, font=("Courier New", 6), fg="white", bg="black", justify="left")
-label.pack(padx=10, pady=10)
-
-window.mainloop()
