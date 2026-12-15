@@ -19,3 +19,4 @@ for y in range(height):
         colour = "\033[38;2;" + str(r) + ";" + str(g) + ";" + str(b) + "m"
         line = line + colour + ramp[index]
     print(line + reset)
+    
