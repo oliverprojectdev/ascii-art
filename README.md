@@ -40,3 +40,4 @@ Each file is one step, building the skills the converter needed:
 - `08_converter.py`  the full image-to-ASCII converter
 - `09_window.py`  displays the ASCII art in its own window (tkinter)
 - `10_window.py`  displays the ASCII art in its own colour within the terminal
+- `11_colour_window.py`  coloured ASCII in a window (pygame)
