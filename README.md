@@ -30,12 +30,13 @@ Run `09_window.py` to open the ASCII art in its own window instead of the termin
 
 Each file is one step, building the skills the converter needed:
 
-- `01_hello_flower.py` — first printed ASCII art
-- `02_variables.py` — storing art in variables
-- `03_patterns.py` — loops: triangles, squares, diamonds
-- `04_colours.py` — coloured terminal text
-- `05_parameters.py` — reusable functions
-- `06_lists.py` — lists, indexing, and the brightness ramp
-- `07_image_test.py` — reading real pixels with Pillow
-- `08_converter.py` — the full image-to-ASCII converter
-- `09_window.py` — displays the ASCII art in its own window (tkinter)
+- `01_hello_flower.py`  first printed ASCII art
+- `02_variables.py`  storing art in variables
+- `03_patterns.py`  loops: triangles, squares, diamonds
+- `04_colours.py`  coloured terminal text
+- `05_parameters.py`  reusable functions
+- `06_lists.py`  lists, indexing, and the brightness ramp
+- `07_image_test.py` reading real pixels with Pillow
+- `08_converter.py`  the full image-to-ASCII converter
+- `09_window.py`  displays the ASCII art in its own window (tkinter)
+- `10_window.py`  displays the ASCII art in its own colour within the terminal
