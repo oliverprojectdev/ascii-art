@@ -1,8 +1,8 @@
-# ASCII Art
+# ASCII art project!
 
 teaching myself Python from scratch by building ASCII art, starting with a single printed flower and ending with a program that turns any image into text art.
 
-## image-to-ASCII converter
+## image-to-ASCII converter!
 
 the main project: it reads an image, measures how light or dark each part is, and swaps each patch for a character of matching density.
 
@@ -14,19 +14,19 @@ the main project: it reads an image, measures how light or dark each part is, an
 
 ![ASCII output](examples/image_output.png)
 
-## how it works
+## how it works!
 
 each pixel's brightness (0–255) maps to a character from a ramp ordered dark → light. Dark areas become heavy characters like `@`, light areas become blank space.
 
-## running it
+## running it!
 
 install Pillow with `pip install pillow`, drop an image named `input.jpg` in the folder, and run `python 08_converter.py`.
 
-## viewing it in a window
+## viewing it in a window!
 
 run `09_window.py` to open the ASCII art in its own window instead of the terminal.
 
-## the learning journey
+## the learning journey!
 
 each file is one step, building the skills the converter needed:
 
